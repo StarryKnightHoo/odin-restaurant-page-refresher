@@ -46,6 +46,54 @@ h1, h2, h3, h4, h5, h6 {
   isolation: isolate;
 }
 
-body {
-    background-color: purple;
+/* Fonts */
+@font-face {
+    font-family: gloock;
+    src: url(../fonts/Gloock-Regular.ttf);
+}
+
+/* Variables */
+:root {
+    /* Colors */
+    --main-color: rgb(28, 61, 74);
+
+    /* Font sizes */
+    --logo-size: clamp(1.5rem, 1.125rem + 1.4vw, 1.75rem);
+    --header-button-size: clamp(1.375rem, 1.0625rem + 1.3vw, 1.625rem);
+
+}
+
+/* Header styling */
+nav {
+    font-family: gloock;
+    display: flex;
+    justify-content: space-between;
+    background-color: var(--main-color);
+    color: white;
+    font-size: var(--header-button-size);
+    font-weight: 300;
+    padding: 1rem;
+    white-space: nowrap;
+    overflow: hidden;
+    min-width: 600px;
+}
+
+nav > div > button {
+    border-style: none;
+    background-color: var(--main-color);
+    color: rgb(247, 241, 241);
+}
+
+nav > div > button:hover {
+    cursor: pointer;
+    color: rgb(216, 216, 216);
+}
+
+nav > div:first-child {
+    font-size: var(--logo-size);
+}
+
+.middle-header-button {
+    margin-left: 2rem;
+    margin-right: 2rem;
 }
