@@ -1,6 +1,6 @@
 import steak from "../images/marcelo-de-la-torre-BuWKiCGY33w-unsplash.jpg"
 
-export function loadHome() {
+export function homePage() {
     let contentDiv = document.querySelector("#content");
     const steakImage = document.createElement("img");
     steakImage.setAttribute("src", steak);

@@ -52,6 +52,11 @@ h1, h2, h3, h4, h5, h6 {
     src: url(../fonts/Gloock-Regular.ttf);
 }
 
+@font-face {
+    font-family: inter;
+    src: url(../fonts/Inter-VariableFont_opsz,wght.ttf);
+}
+
 /* Variables */
 :root {
     /* Colors */
@@ -60,6 +65,8 @@ h1, h2, h3, h4, h5, h6 {
     /* Font sizes */
     --logo-size: clamp(1.5rem, 1.125rem + 1.4vw, 1.75rem);
     --header-button-size: clamp(1.375rem, 1.0625rem + 1.3vw, 1.625rem);
+    --body-size: clamp(1.0625rem, 0.75rem + 1.05vw, 1.3125rem);
+    --section-size: clamp(1.25rem, 0.9375rem + 1.2vw, 1.5rem);
 }
 
 /* Header styling */
@@ -114,4 +121,33 @@ nav > div:first-child {
 
 .quote > div:last-child {
     padding-left: 5rem;
+}
+
+/* About page styling */
+.about {
+    display: flex;
+    font-family: inter;
+    font-size: var(--body-size);
+}
+
+.about-image {
+    height: 100vh;
+    width: auto;
+    
+}
+
+.about > div {
+    padding: 1rem;
+}
+
+.second-about-section {
+    margin-top: 2.5rem;
+    margin-bottom: 2.5rem;
+}
+
+.section {
+    font-family: gloock;
+    font-weight: bold;
+    color: var(--main-color);
+    font-size: var(--section-size);
 }
